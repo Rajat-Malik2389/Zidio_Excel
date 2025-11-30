@@ -1,0 +1,9 @@
+
+> zidio-server@1.0.0 start
+> node index.js
+
+[dotenv@17.2.2] injecting env (1) from .env -- tip: ⚙️  override existing env vars with { override: true }
+(node:28301) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Connected to MongoDB
+Server listening on 4000
